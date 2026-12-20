@@ -1,6 +1,6 @@
-# HardHub
+# HardwareHub
 
-HardHub is a small hardware e-commerce app with product browsing, search, cart, user login, and order management.
+HardwareHub is a small hardware e-commerce app with product browsing, search, cart, user login, and order management.
 
 ## Requirements
 
